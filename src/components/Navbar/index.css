@@ -1,0 +1,125 @@
+/* src/components/index.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 24px;
+  background: linear-gradient(90deg, #221e1c, #030200);
+  color: #fff;
+  position: sticky;
+  top: 0;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover {
+  color: #ff6f00;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  transition:
+    max-width 0.3s,
+    opacity 0.3s;
+}
+.search-container input {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  width: 180px;
+  transition: width 0.3s;
+}
+.search-container input:focus {
+  width: 250px;
+}
+.search-container button {
+  margin-left: 8px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(90deg, #ff6f00, #ffb74d);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.search-container button:hover {
+  background-color: #555;
+}
+
+/* Mobile */
+.mobile-icons {
+  display: none;
+  gap: 12px;
+  align-items: center;
+}
+.mobile-menu-icon,
+.mobile-search-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  padding: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+.nav-links.open {
+  display: flex;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  background: #221e1c;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 24px;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .mobile-icons {
+    display: flex;
+  }
+
+  .search-container {
+    position: absolute;
+    top: 60px;
+    right: 16px;
+    max-width: 0;
+    overflow: hidden;
+    opacity: 0;
+  }
+  .search-container.open {
+    max-width: 200px;
+    opacity: 1;
+  }
+  .search-container input {
+    width: 100%;
+  }
+}
