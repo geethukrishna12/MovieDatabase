@@ -34,9 +34,7 @@
 .search-container {
   display: flex;
   align-items: center;
-  transition:
-    max-width 0.3s,
-    opacity 0.3s;
+  transition: max-width 0.3s, opacity 0.3s;
 }
 .search-container input {
   padding: 6px 12px;

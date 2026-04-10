@@ -30,10 +30,12 @@ const SearchResults = ({query, onClear}) => {
 
   return (
     <div className="page-container">
-      <h1>{`Search Results for ${query}`}</h1>
-      <button type="button" onClick={onClear}>
-        Clear Search
-      </button>
+      <div className="clear-btn-container">
+        <h1>{`Search Results for ${query}`}</h1>
+        <button type="button" onClick={onClear} className="clear-btn">
+          Clear Search
+        </button>
+      </div>
 
       <div className="movies-grid">
         {movies.map(movie => (

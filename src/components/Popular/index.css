@@ -30,6 +30,7 @@
   align-items: center;
   gap: 12px;
   margin: 24px 0;
+  color: #ccc;
   flex-wrap: wrap;
 }
 
